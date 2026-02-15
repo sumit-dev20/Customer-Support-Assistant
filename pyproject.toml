@@ -1,0 +1,15 @@
+[project]
+name = "customer-support-ai-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv-python>=0.0.1",
+    "fastapi[standard]>=0.129.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.9",
+    "streamlit>=1.54.0",
+    "uvicorn>=0.40.0",
+]
